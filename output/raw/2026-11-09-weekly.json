@@ -1,0 +1,129 @@
+{
+  "week": "2026-W46",
+  "date": "2026-11-09",
+  "issue": 22,
+  "highlights": [
+    {
+      "num": "$200",
+      "label": "$200bn financing"
+    },
+    {
+      "num": "126%",
+      "label": "126%during the s"
+    },
+    {
+      "num": "30MW",
+      "label": "30MWac Vungu Sol"
+    },
+    {
+      "num": "9",
+      "label": "篇行业深度分析"
+    }
+  ],
+  "sections": [
+    {
+      "title": "一、政策规划",
+      "items": [
+        {
+          "tag": "GEAPP Energy Alliance",
+          "title": "Global Energy Alliance for People and Planet names Agnes Dasewicz as next Chief Executive Officer",
+          "summary": "",
+          "bullets": [],
+          "source": "GEAPP Energy Alliance",
+          "source_url": "https://energyalliance.org/news-agnes-dasewicz-named-next-ceo/",
+          "date": "2026-11-04",
+          "sub_category": "policy"
+        },
+        {
+          "tag": "PV Magazine · 太阳能",
+          "title": "U.S. solar developers navigate policy stack as Section 232 deadline nears",
+          "summary": "U.S. solar equipment inventories expanded by 126% during the second quarter of 2026 as project developers accelerated procurement to clear a series of federal trade cutoffs. Developers across the country are working to reconcile overlapping federal policies with distinct regulatory objectives. The industry spent the summer navigating the July 4 construction-start deadline, the July 24 tariff transition, Foreign Entity of Concern restrictions, and Federal Communications Commission rules regarding inverter components. Attention has now turned toward Dec. 4, when new Section 232 measures take eff",
+          "bullets": [],
+          "source": "PV Magazine",
+          "source_url": "https://www.pv-magazine.com/2026/11/07/u-s-solar-developers-navigate-policy-stack-as-section-232-deadline-nears/",
+          "date": "2026-11-07",
+          "sub_category": "policy"
+        },
+        {
+          "tag": "AFSIA · 非洲太阳能",
+          "title": "JinkoSolar Highlights Solar Accessibility, Local Manufacturing and Nigerian Project Success at REFA 2026 Media Press Con",
+          "summary": "As a Diamond Partner of the Renewable Energy Forum Africa (REFA) 2026 , JinkoSolar participated in the REFA 2026 Media Press Conference held in Lagos on 29 October, ahead of the main forum scheduled for 25–26 November 2026. Representing JinkoSolar, Sales Manager Esther Eyenobong engaged with media representatives, addressing key questions about solar energy accessibility for Nigerian households, the country's local solar manufacturing ambitions, and JinkoSolar's contributions to major renewable energy projects in Nigeria.",
+          "bullets": [],
+          "source": "AFSIA Solar Africa",
+          "source_url": "https://www.afsiasolar.com/jinkosolar-highlights-solar-accessibility-local-manufacturing-and-nigerian-project-success-at-refa-2026-media-press-conference/",
+          "date": "2026-11-06",
+          "sub_category": "policy"
+        },
+        {
+          "tag": "AFSIA · 非洲太阳能",
+          "title": "Vungu Solar engages Standard Bank South Africa together with Stanbic Bank Zimbabwe to act as its Mandated Lead Arranger",
+          "summary": "Zimbabwean solar project, Vungu Solar, yesterday announced that it has engaged Standard Bank South Africa, together with Stanbic Bank Zimbabwe to act as its mandated lead arranger (MLA) to support financial structuring and manage the debt financing process as the project moves towards financial close. The announcement was made at this year’s Zimbabwe-Zambia Energy Projects Summit (ZimZam). The 30MWac Vungu Solar project has worked, through a cross-government group led by the Ministry of Energy and Power Development, to conclude and pilot a set of standardised documents which, it is hoped, will",
+          "bullets": [],
+          "source": "AFSIA Solar Africa",
+          "source_url": "https://www.afsiasolar.com/vungu-solar-engages-standard-bank-south-africa-together-with-stanbic-bank-zimbabwe-to-act-as-its-mandated-lead-arranger/",
+          "date": "2026-11-06",
+          "sub_category": "policy"
+        },
+        {
+          "tag": "Energy News Network",
+          "title": "Africa’s new energy bank faces a $200bn financing challenge",
+          "summary": "The Africa Energy Bank has named Egyptian banker Helmy Ghazi as its inaugural president, following its formal establishment by Afreximbank and the African Petroleum Producers' Organisation. With $5bn in authorised capital, the Abuja-based institution is intended to finance projects across the energy value chain as African countries seek greater control over the funding of their energy industries. Africa's estimated $200bn energy investment requirement provides the backdrop to the establishment of a new continental financing institution, with the Africa Energy Bank naming its first president on",
+          "bullets": [],
+          "source": "Energy News Network",
+          "source_url": "https://energy-news-network.com/industry-news/africa-energy-bank-helmy-ghazi-president/",
+          "date": "2026-11-08",
+          "sub_category": "policy"
+        },
+        {
+          "tag": "Energy News Network",
+          "title": "Solar Manufacturing Africa: Ghana Calls for Local Production",
+          "summary": "Ghana's Energy and Green Transition Minister John Abdulai Jinapor has called on African countries to develop domestic solar manufacturing, arguing that the continent's renewable energy ambitions must extend beyond installing imported equipment. Speaking at the International Solar Alliance Assembly in India, he identified technology transfer, local industrial capacity and affordable long-term finance as requirements for building an African solar industry.",
+          "bullets": [],
+          "source": "Energy News Network",
+          "source_url": "https://energy-news-network.com/industry-news/solar-manufacturing-africa-ghana/",
+          "date": "2026-11-07",
+          "sub_category": "policy"
+        },
+        {
+          "tag": "PV Tech",
+          "title": "Democratic sweep in US midterms brings reprieve for solar, but federal gridlock persists",
+          "summary": "PV Tech spoke with many industry experts about the midterm election results, covering topics such as permitting, state-level impact and investment appetite.",
+          "bullets": [],
+          "source": "PV Tech",
+          "source_url": "https://www.pv-tech.org/democratic-sweep-in-us-midterms-brings-reprieve-for-solar-but-federal-gridlock-persists/",
+          "date": "2026-11-06",
+          "sub_category": "policy"
+        }
+      ]
+    },
+    {
+      "title": "二、投资数据",
+      "items": [
+        {
+          "tag": "PV Magazine · 太阳能",
+          "title": "How the Solar+ industries can make better decisions for the energy transition",
+          "summary": "The value of a diverse team depends on what happens when its members disagree. Can someone challenge the person in charge? Does their input change a decision? Can they lead change without a senior title? This year, Women in Solar+ Europe (WiSEu) explored these questions at six Solar & Storage Live events across the UK, Spain, Switzerland, Italy and France, bringing together developers and IPPs, investors, consultants, HR and DEI leads, industry associations and innovation teams. Across these conversations, a clear picture emerged: trust gives people the confidence to speak, genuine participati",
+          "bullets": [],
+          "source": "PV Magazine",
+          "source_url": "https://www.pv-magazine.com/2026/11/07/how-the-solar-industries-can-make-better-decisions-for-the-energy-transition/",
+          "date": "2026-11-07",
+          "sub_category": "investment"
+        }
+      ]
+    },
+    {
+      "title": "三、行业动态",
+      "items": [
+        {
+          "tag": "PV Tech",
+          "title": "China’s soaring clean power curtailment highlights regulatory gaps",
+          "summary": "In H1 2026, China rejected enough solar and wind to supply Mexico for a year. Carrie Xiao looks at the country’s curtailment problem.",
+          "bullets": [],
+          "source": "PV Tech",
+          "source_url": "https://www.pv-tech.org/chinas-soaring-clean-power-curtailment-highlights-regulatory-gaps/",
+          "date": "2026-11-06"
+        }
+      ]
+    }
+  ]
+}
