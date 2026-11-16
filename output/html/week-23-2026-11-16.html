@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>非洲离网太阳能市场资讯 2026-11-16 第 23 期</title>
+<style>/* ===== 非洲离网太阳能市场资讯 - 样式 ===== */
+:root {
+  --bg: #f8f9fa;
+  --card: #ffffff;
+  --text: #1a1a2e;
+  --text-secondary: #555770;
+  --text-tertiary: #8e8ea0;
+  --border: #e8e8ee;
+  --green-dark: #0F6E56;
+  --green-light: #1D9E75;
+  --green-bg: #E1F5EE;
+  --green-tag-bg: rgba(15,110,86,0.08);
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, "Noto Sans SC", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+
+.container {
+  max-width: 780px;
+  margin: 0 auto;
+  padding: 32px 24px 56px;
+}
+
+/* ===== Header ===== */
+.header {
+  background: var(--green-dark);
+  color: #fff;
+  padding: 36px 32px 28px;
+  border-radius: var(--radius-lg);
+  margin-bottom: 28px;
+}
+.header h1 {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 4px;
+  letter-spacing: -0.01em;
+}
+.header .subtitle {
+  font-size: 15px;
+  opacity: 0.78;
+  font-weight: 400;
+}
+.header .meta {
+  display: flex;
+  gap: 10px;
+  margin-top: 18px;
+  flex-wrap: wrap;
+}
+.header .meta span {
+  background: rgba(255,255,255,0.15);
+  border-radius: var(--radius-sm);
+  padding: 4px 12px;
+  font-size: 13px;
+  letter-spacing: 0.02em;
+}
+
+/* ===== Stats Row ===== */
+.section-title {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text-tertiary);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin: 36px 0 14px;
+}
+.stats-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin-bottom: 10px;
+}
+.stat-box {
+  background: var(--card);
+  border: 0.5px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 18px 16px;
+  text-align: center;
+}
+.stat-box .num {
+  font-size: 26px;
+  font-weight: 800;
+  color: var(--green-dark);
+  margin-bottom: 6px;
+}
+.stat-box .lbl {
+  font-size: 12px;
+  color: var(--text-secondary);
+  line-height: 1.4;
+}
+@media (max-width: 560px) {
+  .stats-row { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* ===== News Card ===== */
+.news-card {
+  background: var(--card);
+  border: 0.5px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 22px 24px;
+  margin-bottom: 16px;
+  transition: border-color 0.15s;
+}
+.news-card:hover { border-color: var(--green-light); }
+.news-card .tag {
+  display: inline-block;
+  background: var(--green-tag-bg);
+  color: var(--green-dark);
+  font-size: 12px;
+  font-weight: 500;
+  padding: 3px 12px;
+  border-radius: 100px;
+}
+.news-card .card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+.news-card .card-date {
+  font-size: 12px;
+  color: var(--text-tertiary);
+  white-space: nowrap;
+}
+.news-card h3 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: var(--text);
+}
+/* ===== 通用：卡片内列表 & 段落样式 ===== */
+.news-card .summary,
+.company-card .summary {
+  font-size: 14px;
+  color: #000000;
+  margin-bottom: 12px;
+  line-height: 1.7;
+}
+.news-card .bullets,
+.company-card .bullets {
+  list-style: none;
+  margin-bottom: 12px;
+}
+.news-card .bullets li,
+.company-card .bullets li {
+  font-size: 13px;
+  color: var(--text-secondary);
+  padding: 3px 0 3px 18px;
+  position: relative;
+  word-break: break-word;
+}
+.news-card .bullets li::before,
+.company-card .bullets li::before {
+  content: "";
+  position: absolute;
+  left: 2px;
+  top: 10px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--green-light);
+}
+.news-card .mb,
+.company-card .mb { margin-bottom: 10px; }
+.news-card .bullets,
+.company-card .bullets { margin-bottom: 0; }
+.news-card .source {
+  font-size: 12px;
+  color: var(--text-tertiary);
+  margin-top: 4px;
+}
+.news-card .source a {
+  color: var(--green-dark);
+  text-decoration: none;
+}
+.news-card .source a:hover { text-decoration: underline; }
+
+/* ===== Company Card ===== */
+.company-card {
+  background: var(--card);
+  border: 0.5px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 22px 24px;
+  margin-bottom: 16px;
+  transition: border-color 0.15s;
+}
+.company-card:hover { border-color: var(--green-light); }
+.company-card .tag {
+  display: inline-block;
+  background: var(--green-tag-bg);
+  color: var(--green-dark);
+  font-size: 12px;
+  font-weight: 500;
+  padding: 3px 12px;
+  border-radius: 100px;
+}
+.company-card .card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+.company-card .card-date {
+  font-size: 12px;
+  color: var(--text-tertiary);
+  white-space: nowrap;
+}
+.company-card h3 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: var(--text);
+}
+.company-card .source {
+  font-size: 12px;
+  color: var(--text-tertiary);
+  margin-top: 10px;
+}
+.company-card .source a {
+  color: var(--green-dark);
+  text-decoration: none;
+}
+.company-card .source a:hover { text-decoration: underline; }
+
+/* ===== Archive Nav ===== */
+.nav-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+.nav-bar a {
+  font-size: 14px;
+  color: var(--green-dark);
+  text-decoration: none;
+  padding: 4px 0;
+  font-weight: 500;
+}
+.nav-bar a:hover { text-decoration: underline; }
+
+/* ===== Archive Page ===== */
+.archive-list {
+  list-style: none;
+}
+.archive-item {
+  background: var(--card);
+  border: 0.5px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 18px 22px;
+  margin-bottom: 12px;
+  transition: border-color 0.15s;
+}
+.archive-item:hover { border-color: var(--green-light); }
+.archive-item a {
+  text-decoration: none;
+  color: var(--text);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.archive-item .issue-title {
+  font-size: 16px;
+  font-weight: 600;
+}
+.archive-item .issue-meta {
+  font-size: 13px;
+  color: var(--text-tertiary);
+  margin-top: 6px;
+}
+.archive-item .issue-count {
+  font-size: 14px;
+  color: var(--green-dark);
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+/* ===== Footer ===== */
+.footer {
+  text-align: center;
+  font-size: 13px;
+  color: var(--text-tertiary);
+  border-top: 0.5px solid var(--border);
+  padding-top: 24px;
+  margin-top: 40px;
+}
+</style>
+</head>
+<body>
+<div class="container">
+
+  <div class="nav-bar">
+    <a href="archive.html">← 查看往期</a>
+    <span style="font-size:13px;color:var(--text-tertiary)">第 23 期</span>
+  </div>
+
+  <div class="header">
+    <h1>Africa Off-Grid Solar Market News</h1>
+    <p class="subtitle">非洲离网太阳能市场资讯</p>
+    <div class="meta">
+      <span>第 23 期</span>
+      <span>2026-11-16</span>
+      <span>行业动态 · 企业跟踪</span>
+    </div>
+  </div>
+
+  <div class="section-title">本期数据亮点</div>
+  <div class="stats-row"><div class="stat-box"><div class="num">750 million</div><div class="lbl">FSD Africa</div></div><div class="stat-box"><div class="num">0.8%</div><div class="lbl">0.8%above normal</div></div><div class="stat-box"><div class="num">100MW</div><div class="lbl">100MWh beside the</div></div><div class="stat-box"><div class="num">5GW</div><div class="lbl">5GWTOPCon solar</div></div></div>
+
+  <div class="section-title">一、政策规划</div>
+<div class="news-card">
+  <div class="card-top">
+    <span class="tag">FSD Africa</span>
+    <span class="card-date">2026-11-10</span>
+  </div>
+  <h3>UK-funded FSD Africa partners with Nigeria’s pension industry on proposed US$750 million infrastructure fund</h3>
+  <div class="summary">The partnership will support the development of a new investment platform, already attracting interest from 19 Nigerian pension funds to finance energy, transport and digital infrastructure. Lagos, Nigeria, 09 November 2026: Nigeria’s Pension Industry Leadership Council (PILC) and UK-funded specialist development agency FSD Africa have signed an agreement to support the development of a proposed US$750 million infrastructure fund. The fund aims to bring together capital from Nigerian pension funds and development finance to invest in infrastructure projects in Nigeria and selected markets acro</div>
+  
+  <div class="source">来源：<a href="https://fsdafrica.org/uk-funded-fsd-africa-partners-with-nigerias-pension-industry-on-proposed-us750-million-infrastructure-fund/" target="_blank" rel="noopener">FSD Africa</a></div>
+</div>
+<div class="news-card">
+  <div class="card-top">
+    <span class="tag">PV Magazine · 太阳能</span>
+    <span class="card-date">2026-11-14</span>
+  </div>
+  <h3>First attempt to address screen printing-induced degradation in copper-plated heterojunction solar cells</h3>
+  <div class="summary">Screen printing is widely used in solar cell metallization, but the process can cause degradation that adversely affects device performance. The issue is particularly relevant for copper-plated silicon heterojunction (HJT) solar cells, which offer a promising route to reducing metallization costs and reliance on expensive silver. The mechanical pressure and thermal treatments involved in screen printing can damage the sensitive passivating contact structures of HJT solar cells, increasing recombination losses and reducing conversion efficiency. Understanding the underlying degradation mechanis</div>
+  
+  <div class="source">来源：<a href="https://www.pv-magazine.com/2026/11/14/first-attempt-to-address-screen-printing-induced-degradation-in-copper-plated-heterojunction-solar-cells/" target="_blank" rel="noopener">PV Magazine</a></div>
+</div>
+<div class="news-card">
+  <div class="card-top">
+    <span class="tag">PV Magazine · 太阳能</span>
+    <span class="card-date">2026-11-14</span>
+  </div>
+  <h3>Great Lakes irradiance surges as wet weather weighs on Southwest solar resource</h3>
+  <div class="summary">North American irradiance remained close to normal overall in October, but the continental average concealed sharply contrasting conditions for solar assets. Global Horizontal Irradiance (GHI) was 0.8% above normal across North America, while the Great Lakes and Northeast recorded substantial irradiance surpluses and the Southwest and northern Mexico experienced widespread deficits during an unusually wet month, according to analysis using the Solcast API .</div>
+  
+  <div class="source">来源：<a href="https://www.pv-magazine.com/2026/11/14/great-lakes-irradiance-surges-as-wet-weather-weighs-on-southwest-solar-resource/" target="_blank" rel="noopener">PV Magazine</a></div>
+</div>
+<div class="news-card">
+  <div class="card-top">
+    <span class="tag">Energy News Network</span>
+    <span class="card-date">2026-11-15</span>
+  </div>
+  <h3>Botswana battery storage plan puts 100MWh beside the Mmadinare solar cluster</h3>
+  <div class="summary">Botswana Power Corporation has published plans for a 25MW battery with 100MWh of storage beside the Mmadinare solar cluster, with the World Bank funding its construction, as Botswana presents a climate plan at COP31 in Antalya that ranks energy generation as its largest opportunity for carbon market activity. Botswana Power Corporation has published a revised environmental and social management plan, dated 6 November, for a battery storage system of 25MW and 100MWh in 20 battery containers and five power conversion units, to be built on 2 hectares of a 40-hectare plot 8km south-east of Mmadina</div>
+  
+  <div class="source">来源：<a href="https://energy-news-network.com/industry-news/botswana-battery-storage-mmadinare-solar-carbon-market/" target="_blank" rel="noopener">Energy News Network</a></div>
+</div>
+<div class="news-card">
+  <div class="card-top">
+    <span class="tag">Energy News Network</span>
+    <span class="card-date">2026-11-15</span>
+  </div>
+  <h3>Noor PV Multisites puts 350MW of solar across five Moroccan regions out to contractors</h3>
+  <div class="summary">Masen has opened prequalification for its Noor PV Multisites programme, at least 350MW of solar in plants of 40MW to 170MW, with contractors invited to apply by noon on 30 November to build the plants on a turnkey basis and then operate and maintain them. Morocco installed 204MW of utility-scale solar in 2025, and by the middle of that year renewables made up 45.5% of its installed power capacity against a target of 52% for 2030, the position from which the Moroccan Agency for Sustainable Energy (Masen) launched prequalification in October for its Noor PV Multisites programme.</div>
+  
+  <div class="source">来源：<a href="https://energy-news-network.com/industry-news/noor-pv-multisites-puts-350mw-of-solar-across-five-moroccan-regions-out-to-contractors/" target="_blank" rel="noopener">Energy News Network</a></div>
+</div>
+<div class="news-card">
+  <div class="card-top">
+    <span class="tag">PV Tech</span>
+    <span class="card-date">2026-11-13</span>
+  </div>
+  <h3>China’s Drinda scraps plan for 5GW TOPCon solar cell plant in Oman</h3>
+  <div class="summary">Chinese solar cell producer Drinda New Energy Technology has cancelled plans to build a cell manufacturing plant in Oman.</div>
+  
+  <div class="source">来源：<a href="https://www.pv-tech.org/drinda-jietai-scraps-5gw-topcon-cell-manufacturing-facility-oman/" target="_blank" rel="noopener">PV Tech</a></div>
+</div>
+<div class="news-card">
+  <div class="card-top">
+    <span class="tag">PV Tech</span>
+    <span class="card-date">2026-11-13</span>
+  </div>
+  <h3>Metlen starts construction at 252MW/375MWh solar-plus-storage plant in Greece</h3>
+  <div class="summary">Greek developer Metlen Energy and Metals and Greek maritime company Tsakos Group have started construction at a 251.9MW solar-plus-storage project in Greece.</div>
+  
+  <div class="source">来源：<a href="https://www.pv-tech.org/metlen-starts-construction-at-252mw-375mwh-solar-plus-storage-plant-in-greece/" target="_blank" rel="noopener">PV Tech</a></div>
+</div>
+<div class="section-title">三、行业动态</div>
+<div class="news-card">
+  <div class="card-top">
+    <span class="tag">AMDA · 迷你电网</span>
+    <span class="card-date">2026-11-11</span>
+  </div>
+  <h3>One on One with Omotola Agbi: How to structure minigrid finance from day one</h3>
+  <div class="summary">Ore Village Smart Minigrid Project – Odigb</div>
+  
+  <div class="source">来源：<a href="https://www.africamda.org/one-on-one-with-omotola-agbi-how-to-structure-minigrid-finance-from-day-one/" target="_blank" rel="noopener">AMDA Minigrids</a></div>
+</div>
+
+
+  <div class="footer">
+    Africa Solar News · 2026-11-16 · 每周更新
+  </div>
+
+</div>
+</body>
+</html>

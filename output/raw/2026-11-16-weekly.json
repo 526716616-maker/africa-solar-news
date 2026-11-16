@@ -1,0 +1,114 @@
+{
+  "week": "2026-W47",
+  "date": "2026-11-16",
+  "issue": 23,
+  "highlights": [
+    {
+      "num": "750 million",
+      "label": "FSD Africa"
+    },
+    {
+      "num": "0.8%",
+      "label": "0.8%above normal"
+    },
+    {
+      "num": "100MW",
+      "label": "100MWh beside the"
+    },
+    {
+      "num": "5GW",
+      "label": "5GWTOPCon solar"
+    }
+  ],
+  "sections": [
+    {
+      "title": "一、政策规划",
+      "items": [
+        {
+          "tag": "FSD Africa",
+          "title": "UK-funded FSD Africa partners with Nigeria’s pension industry on proposed US$750 million infrastructure fund",
+          "summary": "The partnership will support the development of a new investment platform, already attracting interest from 19 Nigerian pension funds to finance energy, transport and digital infrastructure. Lagos, Nigeria, 09 November 2026: Nigeria’s Pension Industry Leadership Council (PILC) and UK-funded specialist development agency FSD Africa have signed an agreement to support the development of a proposed US$750 million infrastructure fund. The fund aims to bring together capital from Nigerian pension funds and development finance to invest in infrastructure projects in Nigeria and selected markets acro",
+          "bullets": [],
+          "source": "FSD Africa",
+          "source_url": "https://fsdafrica.org/uk-funded-fsd-africa-partners-with-nigerias-pension-industry-on-proposed-us750-million-infrastructure-fund/",
+          "date": "2026-11-10",
+          "sub_category": "policy"
+        },
+        {
+          "tag": "PV Magazine · 太阳能",
+          "title": "First attempt to address screen printing-induced degradation in copper-plated heterojunction solar cells",
+          "summary": "Screen printing is widely used in solar cell metallization, but the process can cause degradation that adversely affects device performance. The issue is particularly relevant for copper-plated silicon heterojunction (HJT) solar cells, which offer a promising route to reducing metallization costs and reliance on expensive silver. The mechanical pressure and thermal treatments involved in screen printing can damage the sensitive passivating contact structures of HJT solar cells, increasing recombination losses and reducing conversion efficiency. Understanding the underlying degradation mechanis",
+          "bullets": [],
+          "source": "PV Magazine",
+          "source_url": "https://www.pv-magazine.com/2026/11/14/first-attempt-to-address-screen-printing-induced-degradation-in-copper-plated-heterojunction-solar-cells/",
+          "date": "2026-11-14",
+          "sub_category": "policy"
+        },
+        {
+          "tag": "PV Magazine · 太阳能",
+          "title": "Great Lakes irradiance surges as wet weather weighs on Southwest solar resource",
+          "summary": "North American irradiance remained close to normal overall in October, but the continental average concealed sharply contrasting conditions for solar assets. Global Horizontal Irradiance (GHI) was 0.8% above normal across North America, while the Great Lakes and Northeast recorded substantial irradiance surpluses and the Southwest and northern Mexico experienced widespread deficits during an unusually wet month, according to analysis using the Solcast API .",
+          "bullets": [],
+          "source": "PV Magazine",
+          "source_url": "https://www.pv-magazine.com/2026/11/14/great-lakes-irradiance-surges-as-wet-weather-weighs-on-southwest-solar-resource/",
+          "date": "2026-11-14",
+          "sub_category": "policy"
+        },
+        {
+          "tag": "Energy News Network",
+          "title": "Botswana battery storage plan puts 100MWh beside the Mmadinare solar cluster",
+          "summary": "Botswana Power Corporation has published plans for a 25MW battery with 100MWh of storage beside the Mmadinare solar cluster, with the World Bank funding its construction, as Botswana presents a climate plan at COP31 in Antalya that ranks energy generation as its largest opportunity for carbon market activity. Botswana Power Corporation has published a revised environmental and social management plan, dated 6 November, for a battery storage system of 25MW and 100MWh in 20 battery containers and five power conversion units, to be built on 2 hectares of a 40-hectare plot 8km south-east of Mmadina",
+          "bullets": [],
+          "source": "Energy News Network",
+          "source_url": "https://energy-news-network.com/industry-news/botswana-battery-storage-mmadinare-solar-carbon-market/",
+          "date": "2026-11-15",
+          "sub_category": "policy"
+        },
+        {
+          "tag": "Energy News Network",
+          "title": "Noor PV Multisites puts 350MW of solar across five Moroccan regions out to contractors",
+          "summary": "Masen has opened prequalification for its Noor PV Multisites programme, at least 350MW of solar in plants of 40MW to 170MW, with contractors invited to apply by noon on 30 November to build the plants on a turnkey basis and then operate and maintain them. Morocco installed 204MW of utility-scale solar in 2025, and by the middle of that year renewables made up 45.5% of its installed power capacity against a target of 52% for 2030, the position from which the Moroccan Agency for Sustainable Energy (Masen) launched prequalification in October for its Noor PV Multisites programme.",
+          "bullets": [],
+          "source": "Energy News Network",
+          "source_url": "https://energy-news-network.com/industry-news/noor-pv-multisites-puts-350mw-of-solar-across-five-moroccan-regions-out-to-contractors/",
+          "date": "2026-11-15",
+          "sub_category": "policy"
+        },
+        {
+          "tag": "PV Tech",
+          "title": "China’s Drinda scraps plan for 5GW TOPCon solar cell plant in Oman",
+          "summary": "Chinese solar cell producer Drinda New Energy Technology has cancelled plans to build a cell manufacturing plant in Oman.",
+          "bullets": [],
+          "source": "PV Tech",
+          "source_url": "https://www.pv-tech.org/drinda-jietai-scraps-5gw-topcon-cell-manufacturing-facility-oman/",
+          "date": "2026-11-13",
+          "sub_category": "policy"
+        },
+        {
+          "tag": "PV Tech",
+          "title": "Metlen starts construction at 252MW/375MWh solar-plus-storage plant in Greece",
+          "summary": "Greek developer Metlen Energy and Metals and Greek maritime company Tsakos Group have started construction at a 251.9MW solar-plus-storage project in Greece.",
+          "bullets": [],
+          "source": "PV Tech",
+          "source_url": "https://www.pv-tech.org/metlen-starts-construction-at-252mw-375mwh-solar-plus-storage-plant-in-greece/",
+          "date": "2026-11-13",
+          "sub_category": "policy"
+        }
+      ]
+    },
+    {
+      "title": "三、行业动态",
+      "items": [
+        {
+          "tag": "AMDA · 迷你电网",
+          "title": "One on One with Omotola Agbi: How to structure minigrid finance from day one",
+          "summary": "Ore Village Smart Minigrid Project – Odigb",
+          "bullets": [],
+          "source": "AMDA Minigrids",
+          "source_url": "https://www.africamda.org/one-on-one-with-omotola-agbi-how-to-structure-minigrid-finance-from-day-one/",
+          "date": "2026-11-11"
+        }
+      ]
+    }
+  ]
+}
