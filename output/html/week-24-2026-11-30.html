@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>非洲离网太阳能市场资讯 2026-11-30 第 24 期</title>
+<style>/* ===== 非洲离网太阳能市场资讯 - 样式 ===== */
+:root {
+  --bg: #f8f9fa;
+  --card: #ffffff;
+  --text: #1a1a2e;
+  --text-secondary: #555770;
+  --text-tertiary: #8e8ea0;
+  --border: #e8e8ee;
+  --green-dark: #0F6E56;
+  --green-light: #1D9E75;
+  --green-bg: #E1F5EE;
+  --green-tag-bg: rgba(15,110,86,0.08);
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, "Noto Sans SC", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+
+.container {
+  max-width: 780px;
+  margin: 0 auto;
+  padding: 32px 24px 56px;
+}
+
+/* ===== Header ===== */
+.header {
+  background: var(--green-dark);
+  color: #fff;
+  padding: 36px 32px 28px;
+  border-radius: var(--radius-lg);
+  margin-bottom: 28px;
+}
+.header h1 {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 4px;
+  letter-spacing: -0.01em;
+}
+.header .subtitle {
+  font-size: 15px;
+  opacity: 0.78;
+  font-weight: 400;
+}
+.header .meta {
+  display: flex;
+  gap: 10px;
+  margin-top: 18px;
+  flex-wrap: wrap;
+}
+.header .meta span {
+  background: rgba(255,255,255,0.15);
+  border-radius: var(--radius-sm);
+  padding: 4px 12px;
+  font-size: 13px;
+  letter-spacing: 0.02em;
+}
+
+/* ===== Stats Row ===== */
+.section-title {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text-tertiary);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin: 36px 0 14px;
+}
+.stats-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin-bottom: 10px;
+}
+.stat-box {
+  background: var(--card);
+  border: 0.5px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 18px 16px;
+  text-align: center;
+}
+.stat-box .num {
+  font-size: 26px;
+  font-weight: 800;
+  color: var(--green-dark);
+  margin-bottom: 6px;
+}
+.stat-box .lbl {
+  font-size: 12px;
+  color: var(--text-secondary);
+  line-height: 1.4;
+}
+@media (max-width: 560px) {
+  .stats-row { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* ===== News Card ===== */
+.news-card {
+  background: var(--card);
+  border: 0.5px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 22px 24px;
+  margin-bottom: 16px;
+  transition: border-color 0.15s;
+}
+.news-card:hover { border-color: var(--green-light); }
+.news-card .tag {
+  display: inline-block;
+  background: var(--green-tag-bg);
+  color: var(--green-dark);
+  font-size: 12px;
+  font-weight: 500;
+  padding: 3px 12px;
+  border-radius: 100px;
+}
+.news-card .card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+.news-card .card-date {
+  font-size: 12px;
+  color: var(--text-tertiary);
+  white-space: nowrap;
+}
+.news-card h3 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: var(--text);
+}
+/* ===== 通用：卡片内列表 & 段落样式 ===== */
+.news-card .summary,
+.company-card .summary {
+  font-size: 14px;
+  color: #000000;
+  margin-bottom: 12px;
+  line-height: 1.7;
+}
+.news-card .bullets,
+.company-card .bullets {
+  list-style: none;
+  margin-bottom: 12px;
+}
+.news-card .bullets li,
+.company-card .bullets li {
+  font-size: 13px;
+  color: var(--text-secondary);
+  padding: 3px 0 3px 18px;
+  position: relative;
+  word-break: break-word;
+}
+.news-card .bullets li::before,
+.company-card .bullets li::before {
+  content: "";
+  position: absolute;
+  left: 2px;
+  top: 10px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--green-light);
+}
+.news-card .mb,
+.company-card .mb { margin-bottom: 10px; }
+.news-card .bullets,
+.company-card .bullets { margin-bottom: 0; }
+.news-card .source {
+  font-size: 12px;
+  color: var(--text-tertiary);
+  margin-top: 4px;
+}
+.news-card .source a {
+  color: var(--green-dark);
+  text-decoration: none;
+}
+.news-card .source a:hover { text-decoration: underline; }
+
+/* ===== Company Card ===== */
+.company-card {
+  background: var(--card);
+  border: 0.5px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 22px 24px;
+  margin-bottom: 16px;
+  transition: border-color 0.15s;
+}
+.company-card:hover { border-color: var(--green-light); }
+.company-card .tag {
+  display: inline-block;
+  background: var(--green-tag-bg);
+  color: var(--green-dark);
+  font-size: 12px;
+  font-weight: 500;
+  padding: 3px 12px;
+  border-radius: 100px;
+}
+.company-card .card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+.company-card .card-date {
+  font-size: 12px;
+  color: var(--text-tertiary);
+  white-space: nowrap;
+}
+.company-card h3 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: var(--text);
+}
+.company-card .source {
+  font-size: 12px;
+  color: var(--text-tertiary);
+  margin-top: 10px;
+}
+.company-card .source a {
+  color: var(--green-dark);
+  text-decoration: none;
+}
+.company-card .source a:hover { text-decoration: underline; }
+
+/* ===== Archive Nav ===== */
+.nav-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+.nav-bar a {
+  font-size: 14px;
+  color: var(--green-dark);
+  text-decoration: none;
+  padding: 4px 0;
+  font-weight: 500;
+}
+.nav-bar a:hover { text-decoration: underline; }
+
+/* ===== Archive Page ===== */
+.archive-list {
+  list-style: none;
+}
+.archive-item {
+  background: var(--card);
+  border: 0.5px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 18px 22px;
+  margin-bottom: 12px;
+  transition: border-color 0.15s;
+}
+.archive-item:hover { border-color: var(--green-light); }
+.archive-item a {
+  text-decoration: none;
+  color: var(--text);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.archive-item .issue-title {
+  font-size: 16px;
+  font-weight: 600;
+}
+.archive-item .issue-meta {
+  font-size: 13px;
+  color: var(--text-tertiary);
+  margin-top: 6px;
+}
+.archive-item .issue-count {
+  font-size: 14px;
+  color: var(--green-dark);
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+/* ===== Footer ===== */
+.footer {
+  text-align: center;
+  font-size: 13px;
+  color: var(--text-tertiary);
+  border-top: 0.5px solid var(--border);
+  padding-top: 24px;
+  margin-top: 40px;
+}
+</style>
+</head>
+<body>
+<div class="container">
+
+  <div class="nav-bar">
+    <a href="archive.html">← 查看往期</a>
+    <span style="font-size:13px;color:var(--text-tertiary)">第 24 期</span>
+  </div>
+
+  <div class="header">
+    <h1>Africa Off-Grid Solar Market News</h1>
+    <p class="subtitle">非洲离网太阳能市场资讯</p>
+    <div class="meta">
+      <span>第 24 期</span>
+      <span>2026-11-30</span>
+      <span>行业动态 · 企业跟踪</span>
+    </div>
+  </div>
+
+  <div class="section-title">本期数据亮点</div>
+  <div class="stats-row"><div class="stat-box"><div class="num">1,100 GW</div><div class="lbl">1,100 GWof cumulativ</div></div><div class="stat-box"><div class="num">$20.3</div><div class="lbl">$20.3m for electr</div></div><div class="stat-box"><div class="num">10 million</div><div class="lbl">nced a GBP10 million</div></div><div class="stat-box"><div class="num">3.5GW</div><div class="lbl">3.5GWsolar PV con</div></div></div>
+
+  <div class="section-title">一、政策规划</div>
+<div class="news-card">
+  <div class="card-top">
+    <span class="tag">FSD Africa</span>
+    <span class="card-date">2026-11-24</span>
+  </div>
+  <h3>Behind the Investment: Unlocking the capital that was always there</h3>
+  <div class="summary">Website publication date: 24 Nov 2026 Author: Joyce Waihiga Contributors: Anne-Marie Chidzero , Evans Osano , Stephen Macharia In April 2025, FSD Africa Investments (FSDAi) announced a GBP 10 million (US$13 million) commitment in ARM-Harith Infrastructure Investment Limited (ARM-Harith). The investment supports the ARM-Harith Climate & Transition (ACT) Fund, a US$200 million vehicle targeting climate-aligned infrastructure across energy, transport, and water.</div>
+  
+  <div class="source">来源：<a href="https://fsdafrica.org/behind-the-investment-unlocking-the-capital-that-was-always-there/" target="_blank" rel="noopener">FSD Africa</a></div>
+</div>
+<div class="news-card">
+  <div class="card-top">
+    <span class="tag">PV Magazine · 太阳能</span>
+    <span class="card-date">2026-11-28</span>
+  </div>
+  <h3>Integrating agrivoltaics with batteries for rural energy and food security in West Africa</h3>
+  <div class="summary">Power system managers around the world are increasingly facing significant challenges with expanding and sustaining the integration of solar energy technologies. This is the result of both its variable generation and the rapid pace of market growth. According to the International Energy Agency , the total installed capacity of solar photovoltaics around the world took 40 years to reach more than 1,100 GW of cumulative capacity in 2022. It took only two more years to double that total.</div>
+  
+  <div class="source">来源：<a href="https://www.pv-magazine.com/2026/11/28/integrating-agrivoltaics-with-batteries-for-rural-energy-and-food-security-in-west-africa/" target="_blank" rel="noopener">PV Magazine</a></div>
+</div>
+<div class="news-card">
+  <div class="card-top">
+    <span class="tag">PV Magazine · 太阳能</span>
+    <span class="card-date">2026-11-28</span>
+  </div>
+  <h3>New model optimizes perovskite-silicon tandem solar cells for satellites</h3>
+  <div class="summary">A research team led by South Korea’s Yonsei University has developed a novel optical and thermal simulation framework to optimize perovskite-silicon tandem solar cells for satellite power systems. The framework accounts for variations in the angle of sunlight incidence and solar cell temperature to identify the perovskite absorber thickness that maximizes average short-circuit current density in a given orbit. “We developed a simulation framework that integrates angle-of-incidence (AOI)-dependent simulations of external quantum efficiency (EQE) and short-circuit current density (Jsc) with orbi</div>
+  
+  <div class="source">来源：<a href="https://www.pv-magazine.com/2026/11/28/new-model-optimizes-perovskite-silicon-tandem-solar-cells-for-satellites/" target="_blank" rel="noopener">PV Magazine</a></div>
+</div>
+<div class="news-card">
+  <div class="card-top">
+    <span class="tag">AFSIA · 非洲太阳能</span>
+    <span class="card-date">2026-11-27</span>
+  </div>
+  <h3>JinkoSolar Named ‘Solar Technology Provider of the Year’ at the AFSIA Solar Awards 2026</h3>
+  <div class="summary">Prestigious recognition highlights JinkoSolar's technological leadership and continued commitment to advancing Africa's renewable energy transition. LAGOS, NIGERIA – 25 November 2026 – JinkoSolar , one of the world's leading solar technology companies, has been named “Solar Technology Provider of the Year” at the 2026 Africa Solar Industry Association (AFSIA) Solar Awards. The award ceremony took place on 25 November in Lagos, Nigeria, alongside the Renewable Energy Forum Africa (REFA) 2026.</div>
+  
+  <div class="source">来源：<a href="https://www.afsiasolar.com/jinkosolar-named-solar-technology-provider-of-the-year-at-the-afsia-solar-awards-2026/" target="_blank" rel="noopener">AFSIA Solar Africa</a></div>
+</div>
+<div class="news-card">
+  <div class="card-top">
+    <span class="tag">Energy News Network</span>
+    <span class="card-date">2026-11-29</span>
+  </div>
+  <h3>Zambia-DRC transmission lines must show “tangible progress”, says Kapala</h3>
+  <div class="summary">Zambia's Minister of Electricity, Peter Kapala, and his DRC counterpart, Aimé Sakombi Molendo, agreed in Kinshasa to fast-track four cross-border transmission lines and to open them to private investment, while ZESCO and SNEL work out how the Congolese utility will repay $20.3m for electricity already supplied. In Kinshasa, where talks between the two governments concluded on 20 November, Zambia's Minister of Electricity, Peter Kapala, and Aimé Sakombi Molendo, the Democratic Republic of Congo's Minister of Hydraulic Resources and Electricity, agreed to fast-track four Zambia-DRC transmission</div>
+  
+  <div class="source">来源：<a href="https://energy-news-network.com/industry-news/zambia-drc-transmission-lines-kinshasa/" target="_blank" rel="noopener">Energy News Network</a></div>
+</div>
+<div class="news-card">
+  <div class="card-top">
+    <span class="tag">Energy News Network</span>
+    <span class="card-date">2026-11-28</span>
+  </div>
+  <h3>Joint LNG buying is on the table for three West African neighbours</h3>
+  <div class="summary">Three West African neighbours, Côte d'Ivoire, Togo and Benin, have signed a World Bank-backed memorandum in Abidjan to coordinate their gas supply and study buying LNG together, with $150m already approved for studies and a ten-year programme, possibly including pipelines between them, due before the World Bank's board by May 2027. In Abidjan on 19 November, Côte d'Ivoire's Minister of Mines, Petroleum and Energy, Mamadou Sangafowa-Coulibaly, signed a gas cooperation memorandum with Togo's Minister Delegate for Energy and Mining Resources, Robert Koffi Messan Eklo, and a representative of Beni</div>
+  
+  <div class="source">来源：<a href="https://energy-news-network.com/industry-news/joint-lng-buying-cote-divoire-togo-benin/" target="_blank" rel="noopener">Energy News Network</a></div>
+</div>
+<div class="news-card">
+  <div class="card-top">
+    <span class="tag">PV Tech</span>
+    <span class="card-date">2026-11-27</span>
+  </div>
+  <h3>Co-locating solar and storage integral to minimise ‘disruptive’ impacts on Central and Eastern European grids</h3>
+  <div class="summary">The co-location of solar PV and BESS was the key talking point at the 2026 SolarPlus Central Eastern Europe event.</div>
+  
+  <div class="source">来源：<a href="https://www.pv-tech.org/co-locating-solar-storage-integral-minimise-disruptive-impacts-central-eastern-european-grids/" target="_blank" rel="noopener">PV Tech</a></div>
+</div>
+<div class="news-card">
+  <div class="card-top">
+    <span class="tag">PV Tech</span>
+    <span class="card-date">2026-11-27</span>
+  </div>
+  <h3>France targeting termination of 3.5GW solar PV contracts</h3>
+  <div class="summary">The French government has proposed terminating 3.5GW of solar PV contracts next year, deeming them disproportionately costly.</div>
+  
+  <div class="source">来源：<a href="https://www.pv-tech.org/france-terminate-3-5gw-solar-pv-contracts/" target="_blank" rel="noopener">PV Tech</a></div>
+</div>
+<div class="section-title">三、行业动态</div>
+<div class="news-card">
+  <div class="card-top">
+    <span class="tag">AFSIA · 非洲太阳能</span>
+    <span class="card-date">2026-11-24</span>
+  </div>
+  <h3>Jinko Solar Celebrates 20 Years of Innovation with Tiger Neo 3.0 and Jinko BESS Showcase in Kenya</h3>
+  <div class="summary">Jinko Solar marked its 20th anniversary in Kenya with an event that placed two pillars of its portfolio at center stage: the Tiger Neo 3.0 photovoltaic module and Jinko ESS battery energy storage solutions. The Nairobi gathering brought together industry professionals, partners, and stakeholders to explore how the combination of high-efficiency solar and advanced storage can address Kenya’s dual challenges of energy access and grid reliability. Tiger Neo 3.0: Engineered for Kenya’s Conditions The Tiger Neo 3.0 served as the anchor of the photovoltaic discussion.</div>
+  
+  <div class="source">来源：<a href="https://www.afsiasolar.com/jinko-solar-celebrates-20-years-of-innovation-with-tiger-neo-3-0-and-jinko-bess-showcase-in-kenya/" target="_blank" rel="noopener">AFSIA Solar Africa</a></div>
+</div>
+
+
+  <div class="footer">
+    Africa Solar News · 2026-11-30 · 每周更新
+  </div>
+
+</div>
+</body>
+</html>

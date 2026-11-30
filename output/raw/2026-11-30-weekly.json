@@ -1,0 +1,124 @@
+{
+  "week": "2026-W49",
+  "date": "2026-11-30",
+  "issue": 24,
+  "highlights": [
+    {
+      "num": "1,100 GW",
+      "label": "1,100 GWof cumulativ"
+    },
+    {
+      "num": "$20.3",
+      "label": "$20.3m for electr"
+    },
+    {
+      "num": "10 million",
+      "label": "nced a GBP10 million"
+    },
+    {
+      "num": "3.5GW",
+      "label": "3.5GWsolar PV con"
+    }
+  ],
+  "sections": [
+    {
+      "title": "一、政策规划",
+      "items": [
+        {
+          "tag": "FSD Africa",
+          "title": "Behind the Investment: Unlocking the capital that was always there",
+          "summary": "Website publication date: 24 Nov 2026 Author: Joyce Waihiga Contributors: Anne-Marie Chidzero , Evans Osano , Stephen Macharia In April 2025, FSD Africa Investments (FSDAi) announced a GBP 10 million (US$13 million) commitment in ARM-Harith Infrastructure Investment Limited (ARM-Harith). The investment supports the ARM-Harith Climate & Transition (ACT) Fund, a US$200 million vehicle targeting climate-aligned infrastructure across energy, transport, and water.",
+          "bullets": [],
+          "source": "FSD Africa",
+          "source_url": "https://fsdafrica.org/behind-the-investment-unlocking-the-capital-that-was-always-there/",
+          "date": "2026-11-24",
+          "sub_category": "policy"
+        },
+        {
+          "tag": "PV Magazine · 太阳能",
+          "title": "Integrating agrivoltaics with batteries for rural energy and food security in West Africa",
+          "summary": "Power system managers around the world are increasingly facing significant challenges with expanding and sustaining the integration of solar energy technologies. This is the result of both its variable generation and the rapid pace of market growth. According to the International Energy Agency , the total installed capacity of solar photovoltaics around the world took 40 years to reach more than 1,100 GW of cumulative capacity in 2022. It took only two more years to double that total.",
+          "bullets": [],
+          "source": "PV Magazine",
+          "source_url": "https://www.pv-magazine.com/2026/11/28/integrating-agrivoltaics-with-batteries-for-rural-energy-and-food-security-in-west-africa/",
+          "date": "2026-11-28",
+          "sub_category": "policy"
+        },
+        {
+          "tag": "PV Magazine · 太阳能",
+          "title": "New model optimizes perovskite-silicon tandem solar cells for satellites",
+          "summary": "A research team led by South Korea’s Yonsei University has developed a novel optical and thermal simulation framework to optimize perovskite-silicon tandem solar cells for satellite power systems. The framework accounts for variations in the angle of sunlight incidence and solar cell temperature to identify the perovskite absorber thickness that maximizes average short-circuit current density in a given orbit. “We developed a simulation framework that integrates angle-of-incidence (AOI)-dependent simulations of external quantum efficiency (EQE) and short-circuit current density (Jsc) with orbi",
+          "bullets": [],
+          "source": "PV Magazine",
+          "source_url": "https://www.pv-magazine.com/2026/11/28/new-model-optimizes-perovskite-silicon-tandem-solar-cells-for-satellites/",
+          "date": "2026-11-28",
+          "sub_category": "policy"
+        },
+        {
+          "tag": "AFSIA · 非洲太阳能",
+          "title": "JinkoSolar Named ‘Solar Technology Provider of the Year’ at the AFSIA Solar Awards 2026",
+          "summary": "Prestigious recognition highlights JinkoSolar's technological leadership and continued commitment to advancing Africa's renewable energy transition. LAGOS, NIGERIA – 25 November 2026 – JinkoSolar , one of the world's leading solar technology companies, has been named “Solar Technology Provider of the Year” at the 2026 Africa Solar Industry Association (AFSIA) Solar Awards. The award ceremony took place on 25 November in Lagos, Nigeria, alongside the Renewable Energy Forum Africa (REFA) 2026.",
+          "bullets": [],
+          "source": "AFSIA Solar Africa",
+          "source_url": "https://www.afsiasolar.com/jinkosolar-named-solar-technology-provider-of-the-year-at-the-afsia-solar-awards-2026/",
+          "date": "2026-11-27",
+          "sub_category": "policy"
+        },
+        {
+          "tag": "Energy News Network",
+          "title": "Zambia-DRC transmission lines must show “tangible progress”, says Kapala",
+          "summary": "Zambia's Minister of Electricity, Peter Kapala, and his DRC counterpart, Aimé Sakombi Molendo, agreed in Kinshasa to fast-track four cross-border transmission lines and to open them to private investment, while ZESCO and SNEL work out how the Congolese utility will repay $20.3m for electricity already supplied. In Kinshasa, where talks between the two governments concluded on 20 November, Zambia's Minister of Electricity, Peter Kapala, and Aimé Sakombi Molendo, the Democratic Republic of Congo's Minister of Hydraulic Resources and Electricity, agreed to fast-track four Zambia-DRC transmission",
+          "bullets": [],
+          "source": "Energy News Network",
+          "source_url": "https://energy-news-network.com/industry-news/zambia-drc-transmission-lines-kinshasa/",
+          "date": "2026-11-29",
+          "sub_category": "policy"
+        },
+        {
+          "tag": "Energy News Network",
+          "title": "Joint LNG buying is on the table for three West African neighbours",
+          "summary": "Three West African neighbours, Côte d'Ivoire, Togo and Benin, have signed a World Bank-backed memorandum in Abidjan to coordinate their gas supply and study buying LNG together, with $150m already approved for studies and a ten-year programme, possibly including pipelines between them, due before the World Bank's board by May 2027. In Abidjan on 19 November, Côte d'Ivoire's Minister of Mines, Petroleum and Energy, Mamadou Sangafowa-Coulibaly, signed a gas cooperation memorandum with Togo's Minister Delegate for Energy and Mining Resources, Robert Koffi Messan Eklo, and a representative of Beni",
+          "bullets": [],
+          "source": "Energy News Network",
+          "source_url": "https://energy-news-network.com/industry-news/joint-lng-buying-cote-divoire-togo-benin/",
+          "date": "2026-11-28",
+          "sub_category": "policy"
+        },
+        {
+          "tag": "PV Tech",
+          "title": "Co-locating solar and storage integral to minimise ‘disruptive’ impacts on Central and Eastern European grids",
+          "summary": "The co-location of solar PV and BESS was the key talking point at the 2026 SolarPlus Central Eastern Europe event.",
+          "bullets": [],
+          "source": "PV Tech",
+          "source_url": "https://www.pv-tech.org/co-locating-solar-storage-integral-minimise-disruptive-impacts-central-eastern-european-grids/",
+          "date": "2026-11-27",
+          "sub_category": "policy"
+        },
+        {
+          "tag": "PV Tech",
+          "title": "France targeting termination of 3.5GW solar PV contracts",
+          "summary": "The French government has proposed terminating 3.5GW of solar PV contracts next year, deeming them disproportionately costly.",
+          "bullets": [],
+          "source": "PV Tech",
+          "source_url": "https://www.pv-tech.org/france-terminate-3-5gw-solar-pv-contracts/",
+          "date": "2026-11-27",
+          "sub_category": "policy"
+        }
+      ]
+    },
+    {
+      "title": "三、行业动态",
+      "items": [
+        {
+          "tag": "AFSIA · 非洲太阳能",
+          "title": "Jinko Solar Celebrates 20 Years of Innovation with Tiger Neo 3.0 and Jinko BESS Showcase in Kenya",
+          "summary": "Jinko Solar marked its 20th anniversary in Kenya with an event that placed two pillars of its portfolio at center stage: the Tiger Neo 3.0 photovoltaic module and Jinko ESS battery energy storage solutions. The Nairobi gathering brought together industry professionals, partners, and stakeholders to explore how the combination of high-efficiency solar and advanced storage can address Kenya’s dual challenges of energy access and grid reliability. Tiger Neo 3.0: Engineered for Kenya’s Conditions The Tiger Neo 3.0 served as the anchor of the photovoltaic discussion.",
+          "bullets": [],
+          "source": "AFSIA Solar Africa",
+          "source_url": "https://www.afsiasolar.com/jinko-solar-celebrates-20-years-of-innovation-with-tiger-neo-3-0-and-jinko-bess-showcase-in-kenya/",
+          "date": "2026-11-24"
+        }
+      ]
+    }
+  ]
+}
