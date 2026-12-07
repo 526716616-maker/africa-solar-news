@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>非洲离网太阳能市场资讯 2026-12-07 第 25 期</title>
+<style>/* ===== 非洲离网太阳能市场资讯 - 样式 ===== */
+:root {
+  --bg: #f8f9fa;
+  --card: #ffffff;
+  --text: #1a1a2e;
+  --text-secondary: #555770;
+  --text-tertiary: #8e8ea0;
+  --border: #e8e8ee;
+  --green-dark: #0F6E56;
+  --green-light: #1D9E75;
+  --green-bg: #E1F5EE;
+  --green-tag-bg: rgba(15,110,86,0.08);
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, "Noto Sans SC", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+
+.container {
+  max-width: 780px;
+  margin: 0 auto;
+  padding: 32px 24px 56px;
+}
+
+/* ===== Header ===== */
+.header {
+  background: var(--green-dark);
+  color: #fff;
+  padding: 36px 32px 28px;
+  border-radius: var(--radius-lg);
+  margin-bottom: 28px;
+}
+.header h1 {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 4px;
+  letter-spacing: -0.01em;
+}
+.header .subtitle {
+  font-size: 15px;
+  opacity: 0.78;
+  font-weight: 400;
+}
+.header .meta {
+  display: flex;
+  gap: 10px;
+  margin-top: 18px;
+  flex-wrap: wrap;
+}
+.header .meta span {
+  background: rgba(255,255,255,0.15);
+  border-radius: var(--radius-sm);
+  padding: 4px 12px;
+  font-size: 13px;
+  letter-spacing: 0.02em;
+}
+
+/* ===== Stats Row ===== */
+.section-title {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text-tertiary);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin: 36px 0 14px;
+}
+.stats-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin-bottom: 10px;
+}
+.stat-box {
+  background: var(--card);
+  border: 0.5px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 18px 16px;
+  text-align: center;
+}
+.stat-box .num {
+  font-size: 26px;
+  font-weight: 800;
+  color: var(--green-dark);
+  margin-bottom: 6px;
+}
+.stat-box .lbl {
+  font-size: 12px;
+  color: var(--text-secondary);
+  line-height: 1.4;
+}
+@media (max-width: 560px) {
+  .stats-row { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* ===== News Card ===== */
+.news-card {
+  background: var(--card);
+  border: 0.5px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 22px 24px;
+  margin-bottom: 16px;
+  transition: border-color 0.15s;
+}
+.news-card:hover { border-color: var(--green-light); }
+.news-card .tag {
+  display: inline-block;
+  background: var(--green-tag-bg);
+  color: var(--green-dark);
+  font-size: 12px;
+  font-weight: 500;
+  padding: 3px 12px;
+  border-radius: 100px;
+}
+.news-card .card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+.news-card .card-date {
+  font-size: 12px;
+  color: var(--text-tertiary);
+  white-space: nowrap;
+}
+.news-card h3 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: var(--text);
+}
+/* ===== 通用：卡片内列表 & 段落样式 ===== */
+.news-card .summary,
+.company-card .summary {
+  font-size: 14px;
+  color: #000000;
+  margin-bottom: 12px;
+  line-height: 1.7;
+}
+.news-card .bullets,
+.company-card .bullets {
+  list-style: none;
+  margin-bottom: 12px;
+}
+.news-card .bullets li,
+.company-card .bullets li {
+  font-size: 13px;
+  color: var(--text-secondary);
+  padding: 3px 0 3px 18px;
+  position: relative;
+  word-break: break-word;
+}
+.news-card .bullets li::before,
+.company-card .bullets li::before {
+  content: "";
+  position: absolute;
+  left: 2px;
+  top: 10px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--green-light);
+}
+.news-card .mb,
+.company-card .mb { margin-bottom: 10px; }
+.news-card .bullets,
+.company-card .bullets { margin-bottom: 0; }
+.news-card .source {
+  font-size: 12px;
+  color: var(--text-tertiary);
+  margin-top: 4px;
+}
+.news-card .source a {
+  color: var(--green-dark);
+  text-decoration: none;
+}
+.news-card .source a:hover { text-decoration: underline; }
+
+/* ===== Company Card ===== */
+.company-card {
+  background: var(--card);
+  border: 0.5px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 22px 24px;
+  margin-bottom: 16px;
+  transition: border-color 0.15s;
+}
+.company-card:hover { border-color: var(--green-light); }
+.company-card .tag {
+  display: inline-block;
+  background: var(--green-tag-bg);
+  color: var(--green-dark);
+  font-size: 12px;
+  font-weight: 500;
+  padding: 3px 12px;
+  border-radius: 100px;
+}
+.company-card .card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+.company-card .card-date {
+  font-size: 12px;
+  color: var(--text-tertiary);
+  white-space: nowrap;
+}
+.company-card h3 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: var(--text);
+}
+.company-card .source {
+  font-size: 12px;
+  color: var(--text-tertiary);
+  margin-top: 10px;
+}
+.company-card .source a {
+  color: var(--green-dark);
+  text-decoration: none;
+}
+.company-card .source a:hover { text-decoration: underline; }
+
+/* ===== Archive Nav ===== */
+.nav-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+.nav-bar a {
+  font-size: 14px;
+  color: var(--green-dark);
+  text-decoration: none;
+  padding: 4px 0;
+  font-weight: 500;
+}
+.nav-bar a:hover { text-decoration: underline; }
+
+/* ===== Archive Page ===== */
+.archive-list {
+  list-style: none;
+}
+.archive-item {
+  background: var(--card);
+  border: 0.5px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 18px 22px;
+  margin-bottom: 12px;
+  transition: border-color 0.15s;
+}
+.archive-item:hover { border-color: var(--green-light); }
+.archive-item a {
+  text-decoration: none;
+  color: var(--text);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.archive-item .issue-title {
+  font-size: 16px;
+  font-weight: 600;
+}
+.archive-item .issue-meta {
+  font-size: 13px;
+  color: var(--text-tertiary);
+  margin-top: 6px;
+}
+.archive-item .issue-count {
+  font-size: 14px;
+  color: var(--green-dark);
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+/* ===== Footer ===== */
+.footer {
+  text-align: center;
+  font-size: 13px;
+  color: var(--text-tertiary);
+  border-top: 0.5px solid var(--border);
+  padding-top: 24px;
+  margin-top: 40px;
+}
+</style>
+</head>
+<body>
+<div class="container">
+
+  <div class="nav-bar">
+    <a href="archive.html">← 查看往期</a>
+    <span style="font-size:13px;color:var(--text-tertiary)">第 25 期</span>
+  </div>
+
+  <div class="header">
+    <h1>Africa Off-Grid Solar Market News</h1>
+    <p class="subtitle">非洲离网太阳能市场资讯</p>
+    <div class="meta">
+      <span>第 25 期</span>
+      <span>2026-12-07</span>
+      <span>行业动态 · 企业跟踪</span>
+    </div>
+  </div>
+
+  <div class="section-title">本期数据亮点</div>
+  <div class="stats-row"><div class="stat-box"><div class="num">39 billion</div><div class="lbl">unches USD39 billion</div></div><div class="stat-box"><div class="num">350 MW</div><div class="lbl">350 MWin Strategic</div></div><div class="stat-box"><div class="num">175 kW</div><div class="lbl">175 kWp hybrid sol</div></div><div class="stat-box"><div class="num">489MW</div><div class="lbl">489MWTexas solar </div></div></div>
+
+  <div class="section-title">一、政策规划</div>
+<div class="news-card">
+  <div class="card-top">
+    <span class="tag">FSD Africa</span>
+    <span class="card-date">2026-12-02</span>
+  </div>
+  <h3>Ethiopia launches USD 39 billion capital markets masterplan to put the nation’s savings to work</h3>
+  <div class="summary">Pension assets held in government securities to fall from 95% to below 70% within ten years, freeing capital for industry, housing and infrastructure Listed companies to rise from eight to 50, and retail investor accounts from 28,117 to 750,000 Value of listed domestic companies targeted at 6.3 trillion Ethiopian birr (ETB), or USD 39 billion, by Year 10 Foreign investors to hold 20% of listed company value, up from a minimal share today Addis Ababa, Ethiopia, 02 December 2026: The Ethiopian Capital Markets Authority (ECMA) has today launched the country’s first ten-year Capital Markets Master</div>
+  
+  <div class="source">来源：<a href="https://fsdafrica.org/ethiopia-launches-usd-39-billion-capital-markets-masterplan-to-put-the-nations-savings-to-work/" target="_blank" rel="noopener">FSD Africa</a></div>
+</div>
+<div class="news-card">
+  <div class="card-top">
+    <span class="tag">AFSIA · 非洲太阳能</span>
+    <span class="card-date">2026-12-02</span>
+  </div>
+  <h3>AIKO Secures 350 MW in Strategic Distribution Agreements in Lagos, Nigeria.</h3>
+  <div class="summary">Nigeria’s clean energy transition gained significant momentum, as global solar technology pioneer AIKO signed two major Distribution Memoranda of Understanding (MOUs) totalling 350 MW for it’s C&I, Residential and Small Utility Scale applications, on the opening day of REFA 2026 in Lagos. Led by AIKO MEA’s, head of C&I and channel Development, Mr E. Ulrich Dedo - the Distribution Partnership MoU signing were witnessed by Nigeria’s Minister of Power, the European Union Ambassador to Nigeria, and distinguished officials from the private sector and investment banking community.</div>
+  
+  <div class="source">来源：<a href="https://www.afsiasolar.com/aiko-secures-350-mw-in-strategic-distribution-agreements-in-lagos-nigeria/" target="_blank" rel="noopener">AFSIA Solar Africa</a></div>
+</div>
+<div class="news-card">
+  <div class="card-top">
+    <span class="tag">PV Tech</span>
+    <span class="card-date">2026-12-04</span>
+  </div>
+  <h3>Zelestra secures US$754 million green financing for 489MW Texas solar portfolio</h3>
+  <div class="summary">Zelestra has secured US$754 million in green financing for 489MW of Texas solar projects, taking US project financing to US$2.8 billion.</div>
+  
+  <div class="source">来源：<a href="https://www.pv-tech.org/zelestra-secures-us754-million-green-financing-for-489mw-texas-solar-portfolio/" target="_blank" rel="noopener">PV Tech</a></div>
+</div>
+<div class="section-title">二、投资数据</div>
+<div class="news-card">
+  <div class="card-top">
+    <span class="tag">PV Magazine · 太阳能</span>
+    <span class="card-date">2026-12-05</span>
+  </div>
+  <h3>‘Standalone PV is pretty much dead in Germany’</h3>
+  <div class="summary">Europe’s solar industry is undergoing a structural transformation as developers increasingly shift their focus from installed capacity to the value of the electricity generated by their assets. Falling capture prices, negative electricity prices and growing curtailment are making standalone solar projects increasingly difficult to finance in several major European markets, while higher interest rates are putting additional pressure on developers’ balance sheets. Speaking during the opening day of pv magazine Week Europe 2026 , Martin Supancic, director of business development at Trina Solar, s</div>
+  
+  <div class="source">来源：<a href="https://www.pv-magazine.com/2026/12/05/standalone-pv-is-pretty-much-dead-in-germany/" target="_blank" rel="noopener">PV Magazine</a></div>
+</div>
+<div class="news-card">
+  <div class="card-top">
+    <span class="tag">PV Magazine · 太阳能</span>
+    <span class="card-date">2026-12-05</span>
+  </div>
+  <h3>‘We can prevent a solar Chernobyl’</h3>
+  <div class="summary">The global solar industry is entering a critical phase in which increasingly sophisticated cyberattacks could threaten not only the profitability of PV assets but also public confidence in renewable energy technologies. Speaking during the fourth and final day of pv magazine Week Europe 2026 , Uri Sadot, CEO of cybersecurity specialist SolarDefend, drew a parallel with the nuclear industry, warning that a major cybersecurity incident could have far-reaching consequences for the energy transition. “We can prevent a renewable Chernobyl. We can prevent a solar Chernobyl,” he said.</div>
+  
+  <div class="source">来源：<a href="https://www.pv-magazine.com/2026/12/05/we-can-prevent-a-solar-chernobyl/" target="_blank" rel="noopener">PV Magazine</a></div>
+</div>
+<div class="news-card">
+  <div class="card-top">
+    <span class="tag">PV Tech</span>
+    <span class="card-date">2026-12-04</span>
+  </div>
+  <h3>Canadian Solar Q3 solar module shipments fall 31%</h3>
+  <div class="summary">Canadian Solar has reported a net loss attributable to shareholders of US$321 million in the third quarter of 2026.</div>
+  
+  <div class="source">来源：<a href="https://www.pv-tech.org/canadian-solar-q3-solar-module-shipments-fall-31/" target="_blank" rel="noopener">PV Tech</a></div>
+</div>
+<div class="news-card">
+  <div class="card-top">
+    <span class="tag">AMDA · 迷你电网</span>
+    <span class="card-date">2026-11-30</span>
+  </div>
+  <h3>Why the Cost of Capital Decides Africa’s Energy Future: One-on-One with Aptech Africa CEO Metkel Abraham</h3>
+  <div class="summary">An aerial view of the 175 kWp hybrid solar power system in Burundi, featuring custom solar carports and roof-mounted panels designed and installed</div>
+  
+  <div class="source">来源：<a href="https://www.africamda.org/why-the-cost-of-capital-decides-africas-energy-future-one-on-one-with-aptech-africa-ceo-metkel-abraham/" target="_blank" rel="noopener">AMDA Minigrids</a></div>
+</div>
+<div class="section-title">三、行业动态</div>
+<div class="news-card">
+  <div class="card-top">
+    <span class="tag">SolarAfrica · 太阳能洞察</span>
+    <span class="card-date">2026-12-03</span>
+  </div>
+  <h3>South Africa’s Energy Market in 2026: 4 Power Moves</h3>
+  <div class="summary"><div class="elementor-element elementor-element-b0fc10a elementor-widget elementor-widget-heading" data-id="b0fc10a" data-element_type="widget" data-e-type="widget" id="blog-category-</div>
+  
+  <div class="source">来源：<a href="https://solarafrica.com/insights/south-africas-energy-market-in-2026-4-power-moves/" target="_blank" rel="noopener">SolarAfrica Insights</a></div>
+</div>
+<div class="section-title">四、重点企业动态</div>
+<div class="company-card">
+  <div class="card-top">
+    <span class="tag">企业动态 · Sun King</span>
+    <span class="card-date">2026-12-01</span>
+  </div>
+  <h3>Solar Slashes Energy Costs and Lights Up Nigeria’s Small Business Economy, Study Finds</h3>
+  
+  <div class="source">来源：<a href="https://sunking.com/news-blog/solar-slashes-energy-costs-and-lights-up-nigerias-small-business-economy-study-finds/" target="_blank" rel="noopener">Sun King</a></div>
+</div>
+
+
+  <div class="footer">
+    Africa Solar News · 2026-12-07 · 每周更新
+  </div>
+
+</div>
+</body>
+</html>
